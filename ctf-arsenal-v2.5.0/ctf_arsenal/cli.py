@@ -68,7 +68,7 @@ def _run_analysis(input_path: Path, output_root: Path, *, extract_media: bool = 
 def _interactive_tui(output_root: Path) -> int:
     print("\n╔══════════════════════════════════════╗")
     print("║        CTF Arsenal · Terminale       ║")
-    print("║   Forensics + Crypto + Symbolic 2.4.1   ║")
+    print("║   Forensics + Crypto + Symbolic 2.5.0   ║")
     print("╚══════════════════════════════════════╝")
     while True:
         print("\n  1) Analizza un artefatto")
@@ -137,9 +137,9 @@ def _interactive_tui(output_root: Path) -> int:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="ctf-arsenal",
-        description="CTF Arsenal 2.4.1 - deterministic cryptanalysis, symbolic solving and CTF strategy playbook for Kali Linux",
+        description="CTF Arsenal 2.5.0 - deterministic cryptanalysis, symbolic solving and CTF strategy playbook for Kali Linux",
     )
-    parser.add_argument("--version", action="version", version="CTF Arsenal 2.4.1")
+    parser.add_argument("--version", action="version", version="CTF Arsenal 2.5.0")
     sub = parser.add_subparsers(dest="command")
 
     sub.add_parser("tui", help="Apri il menu interattivo testuale")

@@ -1,4 +1,4 @@
-# CTF Arsenal 2.4.1
+# CTF Arsenal 2.5.0
 
 **Workbench locale e deterministico per digital forensics e challenge CTF su Kali Linux.**
 
@@ -10,6 +10,20 @@
 - **Ambito:** digital forensics, steganografia, immagini, video, audio, PCAP, archivi, documenti, disk image, memory dump e analisi file.
 
 Il motore decisionale usa regole esplicite, firme dei formati, analisi statica, algoritmi deterministici e strumenti specialistici già esistenti. Non promette di risolvere ogni challenge: mostra ciò che ha osservato, i comandi effettivamente eseguiti, i limiti incontrati e i test successivi suggeriti.
+
+
+## 0. Dashboard Web e personalizzazione (2.5.0)
+
+La dashboard Web adotta una grafica scura tra Cyberpunk Terminal e Digital Forensics.
+La navigazione separa Panoramica, Nuova analisi, Strumenti, Knowledge Base e Impostazioni.
+La Knowledge Base si apre su una pagina dedicata e non occupa la schermata iniziale.
+
+In **Impostazioni** puoi scegliere tra sei palette (Verde Arsenal, Amber Ops, Cyan Matrix,
+Violet Trace, Crimson Alert e Ice Protocol) oppure selezionare un colore personalizzato.
+La preferenza viene salvata nel browser e riapplicata alla visita successiva.
+
+Le attività recenti mostrate nella dashboard sono un riepilogo locale del browser corrente;
+i report completi restano nel workspace server dell'applicazione.
 
 ## 1. Installazione automatica su Kali Linux
 

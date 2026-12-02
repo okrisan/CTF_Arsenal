@@ -412,7 +412,7 @@ def test_web_strategy_and_symbolic_routes():
     from ctf_arsenal.web import app
     client = TestClient(app)
     health = client.get("/api/health")
-    assert health.status_code == 200 and health.json()["version"] == "2.4.1"
+    assert health.status_code == 200 and health.json()["version"] == "2.5.0"
     strategies = client.get("/api/strategies?q=pcap")
     assert strategies.status_code == 200
     assert strategies.json()["count"] >= 1
@@ -477,3 +477,24 @@ class InstallerTests(unittest.TestCase):
         self.assertNotIn("z3-solver", core)
         self.assertIn("angr", symbolic)
         self.assertIn("z3-solver", symbolic)
+
+
+def test_web_ui_navigation_and_theme_customization():
+    from fastapi.testclient import TestClient
+    from ctf_arsenal.web import app
+
+    client = TestClient(app)
+    response = client.get("/")
+    assert response.status_code == 200
+    page = response.text
+    assert 'data-page="dashboard"' in page
+    assert 'data-page="knowledge"' in page
+    assert 'data-page="settings"' in page
+    assert 'data-theme-choice="green"' in page
+    assert 'data-theme-choice="cyan"' in page
+    assert 'id="customAccent"' in page
+    assert "ctf-arsenal-theme-v1" in page
+    assert 'id="strategyCatalog"' in page
+    assert 'id="strategyCatalog"' not in page.split('data-page="dashboard"', 1)[1].split('</section>', 1)[0]
+    assert 'NO LLM' not in page.upper()
+    assert 'NESSUN LLM' not in page.upper()

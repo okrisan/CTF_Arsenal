@@ -213,7 +213,7 @@ def analyze_file(path: Path, workdir: Path, *, profile: str = "auto",
 
     report: dict[str, Any] = {
         "application": "CTF Arsenal",
-        "version": "2.4.1",
+        "version": "2.5.0",
         "analysis_time_utc": datetime.now(timezone.utc).isoformat(),
         "mode": "deterministic-local-forensics",
         "llm_used": False,

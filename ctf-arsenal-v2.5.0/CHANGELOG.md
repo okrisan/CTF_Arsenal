@@ -1,3 +1,13 @@
+## 2.5.0
+
+- Ridisegnata la dashboard con stile Cyberpunk Terminal + Digital Forensics.
+- Aggiunta navigazione separata per Dashboard, Nuova analisi, Strumenti, Knowledge Base e Impostazioni.
+- Spostata la Knowledge Base su una schermata dedicata, accessibile dal menu.
+- Aggiunte sei palette cromatiche e un selettore colore personalizzato.
+- Salvata la preferenza di colore nel browser e mantenute le funzionalità/API esistenti.
+- Rimossi dalla GUI i riferimenti all'architettura interna non pertinenti all'uso.
+- Aggiunta una lista delle analisi recenti salvata localmente nel browser.
+
 ## 2.4.1
 
 - Added `setup.sh` for Kali/Debian: installs available APT tools, creates/reuses `.venv`, installs core and optional Python dependencies, and runs post-install checks.
