@@ -1,0 +1,2 @@
+# Test dependencies only; not required to run CTF Arsenal.
+pytest>=7.0

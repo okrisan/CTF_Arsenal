@@ -1,0 +1,3 @@
+# Optional symbolic engines; installed by setup.sh unless --skip-symbolic is used.
+angr>=9.2.0
+z3-solver>=4.12.2

@@ -1,0 +1,5 @@
+# Core runtime dependencies. For editable installation use: pip install -e .
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+Pillow>=10.0
